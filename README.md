@@ -6,21 +6,63 @@ The **Bornona** fixed Bangla keyboard layout for macOS. It is a native keyboard 
 
 ![Bornona typing guide: the keyboard shows which key to press next](docs/guide.png)
 
-## ইনস্টল
+## ম্যাকে ইনস্টল
 
-1. ওপরের সবুজ **Code** বাটন থেকে **Download ZIP** নিন, তারপর ZIP-টা খুলুন।
-2. Finder-এ **Go → Go to Folder** খুলে `~/Library/Keyboard Layouts` লিখুন।
-3. **Bornona.bundle** সেখানে কপি করুন।
-4. লগ আউট করে আবার লগ ইন করুন।
-5. **System Settings → Keyboard → Input Sources → Edit → +** থেকে **Bangla**-র নিচে **Bornona** যোগ করুন।
+### ধাপ ১: ডাউনলোড
 
-## Install
+এই পেজের ওপরে সবুজ **Code** বাটন → **Download ZIP**। **Downloads** ফোল্ডারে ZIP-টা পাবেন। ডাবল ক্লিক করে খুলুন (Safari নিজেই খুলে দিতে পারে)।
 
-1. Click the green **Code** button, choose **Download ZIP**, and open the ZIP.
-2. In Finder choose **Go → Go to Folder** and enter `~/Library/Keyboard Layouts`.
-3. Copy **Bornona.bundle** into that folder.
-4. Log out and log in again.
-5. Go to **System Settings → Keyboard → Input Sources → Edit → +** and add **Bornona**, listed under **Bangla**.
+### ধাপ ২: ফাইলটা ঠিক জায়গায় রাখুন
+
+1. খোলা ফোল্ডার থেকে **Bornona.bundle** সিলেক্ট করে `Cmd+C` চাপুন।
+2. Finder-এ `Cmd+Shift+G` চাপুন।
+3. `~/Library/Keyboard Layouts` লিখে **Enter** চাপুন।
+4. সেখানে `Cmd+V` চেপে পেস্ট করুন।
+
+Windows কিবোর্ডে `Cmd`-এর জায়গায় **Windows কী** চাপুন।
+
+### ধাপ ৩: লগ আউট করে আবার লগ ইন
+
+**Apple মেনু → Log Out**। এটা না করলে তালিকায় Bornona না-ও আসতে পারে।
+
+### ধাপ ৪: Bornona যোগ করুন
+
+1. **System Settings → Keyboard** খুলুন।
+2. **Input Sources**-এর পাশে **Edit** চাপুন।
+3. নিচে **+** চাপুন, বাঁ দিক থেকে **Bangla** বাছুন।
+4. **Bornona** বেছে **Add** চাপুন।
+
+### ধাপ ৫: পরীক্ষা করুন
+
+মেনু বার থেকে **Bornona** বেছে Notes-এ `H` `A` `M` `I` চাপুন। **আমি** এলে সব ঠিক আছে।
+
+### Terminal দিয়ে (ধাপ ১ ও ২-এর বদলে)
+
+**Terminal** খুলে এই লাইনটা পেস্ট করে **Enter** চাপুন, তারপর ধাপ ৩ থেকে করুন:
+
+```bash
+mkdir -p ~/Library/"Keyboard Layouts" && curl -fsSL https://github.com/zunnunahmed/bornona-bangla-keyboard-mac/archive/refs/heads/main.tar.gz | tar -xz -C ~/Library/"Keyboard Layouts" --strip-components=1 "*/Bornona.bundle"
+```
+
+### মুছতে চাইলে
+
+**Input Sources** থেকে Bornona বাদ দিন, তারপর ওই ফোল্ডার থেকে **Bornona.bundle** মুছে ফেলুন।
+
+## Install on a Mac
+
+1. **Download:** click the green **Code** button, choose **Download ZIP**, and open the ZIP in Downloads.
+2. **Copy the file:** select **Bornona.bundle** and press `Cmd+C`. In Finder press `Cmd+Shift+G`, enter `~/Library/Keyboard Layouts`, press Return, then press `Cmd+V`.
+3. **Log out and log in again** from the Apple menu.
+4. **Add it:** open **System Settings → Keyboard**, click **Edit** next to **Input Sources**, click **+**, choose **Bangla**, then **Bornona**, and click **Add**.
+5. **Test it:** choose **Bornona** in the menu bar and press `H` `A` `M` `I` in Notes. You should see **আমি**.
+
+**With Terminal,** this line replaces steps 1 and 2:
+
+```bash
+mkdir -p ~/Library/"Keyboard Layouts" && curl -fsSL https://github.com/zunnunahmed/bornona-bangla-keyboard-mac/archive/refs/heads/main.tar.gz | tar -xz -C ~/Library/"Keyboard Layouts" --strip-components=1 "*/Bornona.bundle"
+```
+
+If `Keyboard Layouts` does not exist, create a folder with that name inside `~/Library`. The Terminal line does this for you.
 
 To uninstall, remove Bornona from Input Sources and delete `Bornona.bundle` from that folder.
 
