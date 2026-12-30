@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8">
+<title>Bornona typing guide</title>
+<meta name="claude:search" content="A Bangla typing guide for the Bornona fixed keyboard layout on Mac. Pick a word from easy to hard, or enter any Bangla word, and an on-screen keyboard lights up each key to press in order, with a practice box that checks typing. Peacock teal, pink and yellow rickshaw-art look with flowers and a large raised keyboard. Also called a Bangla typing tutor, keyboard chart or key map.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;700&family=Hind+Siliguri:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1b1e);--ink:light-dark(#10292d,#e9f6f6);--soft:light-dark(#48656a,#a5c3c6);--line:light-dark(#d5e4e5,#25444a);--sea:light-dark(#006a75,#00434b);--deep:light-dark(#004b54,#002b31);--pink:#e0216b;--yel:#ffcf33;--tint:light-dark(#fff3f7,#13282c);--card:light-dark(#fff,#18343a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hind Siliguri","Kohinoor Bangla",sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,4.5vw,64px) max(5vw,16px)}.in{max-width:1160px;margin:auto;position:relative}
+h1,h2,h3,.word{font-family:"Baloo Da 2","Kohinoor Bangla",sans-serif;line-height:1.15;margin:0}
+h1{font-size:clamp(33px,5vw,50px)}h2{font-size:clamp(27px,3.6vw,38px)}h3{font-size:22px}
+p{margin:6px 0 0;max-width:66ch}
+.hero{background:var(--sea);color:#fff;position:relative;overflow:hidden;padding-bottom:56px}
+.fl{position:absolute;width:clamp(210px,30vw,390px);pointer-events:none}
+.fl.a{left:-9%;top:150px}.fl.b{right:-9%;top:110px}
+.edge{height:26px;margin-top:-26px;position:relative;background:radial-gradient(circle at 50% 100%,var(--bg) 0 9px,var(--yel) 9.5px 14px,var(--pink) 14.5px 20px,transparent 20.5px) 50% 0/40px 26px repeat-x}
+.top{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between}
+form{display:flex;gap:8px;flex:1 1 300px;max-width:440px}form button{flex:none}
+label{display:block;font-weight:500}
+input[type=text]{width:100%;min-height:48px;padding:6px 18px;border:0;border-radius:24px;font:500 19px "Hind Siliguri","Kohinoor Bangla",sans-serif;background:#fff;color:#10292d}
+input::placeholder{color:#5c767a}
+button{font:600 16px "Hind Siliguri","Kohinoor Bangla",sans-serif;min-height:46px;padding:6px 20px;border:0;border-radius:24px;cursor:pointer;background:var(--deep);color:#fff}
+button.go{background:var(--yel);color:#10292d}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.stage{display:grid;justify-items:center;text-align:center;gap:10px;margin:clamp(18px,3vw,34px) auto;max-width:820px;min-height:270px;align-content:center}
+.word{font-size:clamp(64px,11vw,124px);font-weight:700;line-height:1.35;overflow-wrap:anywhere}
+.word.long{font-size:clamp(44px,7vw,80px)}
+.word i{font-style:normal;opacity:.45}
+.steps{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.steps button{display:grid;justify-items:center;padding:5px 14px 7px;line-height:1.35;min-width:62px;border-radius:14px}
+.steps b{font-size:14px;color:#bfe6e8}.steps span{font-size:22px}
+.steps .was{background:#fff;color:#10292d}.steps .was b{color:#48656a}
+.steps .on{background:var(--pink);color:#fff}.steps .on b{color:#fff}
+.stage p{font-weight:500}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin-top:12px}
+.ctl label{display:flex;gap:8px;align-items:center;min-height:44px;margin-inline-start:6px}
+input[type=checkbox]{width:20px;height:20px;accent-color:#ffcf33}
+.scroll{overflow-x:auto;padding-bottom:6px}
+.kb{min-width:680px;background:linear-gradient(#17363b,#0c2226);border-radius:22px;padding:16px 16px 20px;display:grid;gap:10px;box-shadow:0 10px 0 #061518}
+.kb div{display:flex;gap:7px}
+.k{flex:1 1 0;height:56px;border-radius:10px;background:#fff;color:#10292d;display:grid;grid-template:1fr 1fr/1fr 1fr;padding:3px 7px;line-height:1.2;align-items:center;box-shadow:0 5px 0 #a9bfc2;transition:transform .12s,box-shadow .12s}
+.k s{text-decoration:none;font-size:13px;font-weight:600;color:#5c767a}.k u{text-decoration:none;font-size:15px;text-align:end;white-space:nowrap;color:#b3154f}
+.k em{grid-column:1/3;font-style:normal;font-weight:600;font-size:21px;text-align:center;white-space:nowrap}
+.k.v{background:#ffe79a;box-shadow:0 5px 0 #d3ac36}
+.k.m{flex:1.7 1 0;display:grid;place-items:center;grid-template:1fr/1fr;font-weight:600;font-size:14px;background:#2f5a61;color:#e9f6f6;box-shadow:0 5px 0 #1a3a40}
+.k.sp{flex:7 1 0}
+.k.on{background:var(--pink);color:#fff;transform:translateY(4px);box-shadow:0 1px 0 #8d0d3e}.k.on s,.k.on u{color:#fff}
+.k.on.sh:not(.m) em,.k.on.no u{opacity:.5}.k.on.sh:not(.m) u{font-size:20px;font-weight:700}
+.note{font-size:15px;color:#d5f0f1;margin-top:14px}
+.try{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:18px}
+.try label{flex:none;font-size:19px}.try input{flex:1 1 220px;max-width:400px}.try output{font-weight:600;font-size:18px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:34px 44px;margin-top:28px}
+.rules .word{font-size:52px;color:light-dark(#c4145a,#ff7fab);line-height:1.4}
+.rules p{color:var(--soft)}
+.seq{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.rules .seq{margin-top:10px}
+kbd{font:600 14px "Hind Siliguri",sans-serif;background:var(--card);color:var(--ink);border-radius:7px;padding:3px 9px;box-shadow:0 0 0 1px var(--line),0 3px 0 var(--line);white-space:nowrap}
+kbd.s{background:light-dark(#ffdce8,#5c1a36)}kbd.a{background:light-dark(#ffe79a,#5b4711)}
+.lv{background:var(--tint)}#levels{margin-top:26px;display:grid;gap:22px}
+.lv section{display:grid;grid-template-columns:230px minmax(0,1fr);background:var(--card);border-radius:22px;overflow:hidden}
+.lv header{background:var(--c);color:#fff;padding:20px 24px 24px}
+.lv header .word{font-size:78px;line-height:1.3}.lv header p{font-size:16px}
+.ws{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:4px 14px;padding:16px;align-content:start}
+.ws button{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;text-align:start;background:none;color:var(--ink);padding:8px 12px 12px;border-radius:14px;align-content:start}
+.ws button:hover{background:var(--tint)}.ws .word{font-size:29px}
+.ref{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:34px 52px;margin-top:24px}
+ul{list-style:none;margin:10px 0 0;padding:0}
+.ref li{display:grid;grid-template-columns:78px minmax(0,1fr);align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.ref li b{font:700 27px "Baloo Da 2","Kohinoor Bangla",sans-serif}
+footer{background:var(--sea);height:44px}
+@media(max-width:760px){.lv section{grid-template-columns:minmax(0,1fr)}.lv header{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 18px;align-items:center;padding:10px 20px}.lv header .word{font-size:50px;grid-row:1/3}.lv header p{margin:0}.fl{width:150px}.fl.a{left:-88px;top:268px}.fl.b{right:-88px;top:268px}.hero:has(.word.long) .fl{display:none}.stage{min-height:0}}
+@media(prefers-reduced-motion:reduce){.k{transition:none}}
+</style></head><body>
+<header class="band hero"><svg class="fl a" viewBox="-100 -100 200 200" aria-hidden="true"></svg><svg class="fl b" viewBox="-100 -100 200 200" aria-hidden="true"></svg><div class="in">
+ <div class="top"><div><h1>Bornona দিয়ে বাংলা লেখা</h1><p>গোলাপি কী-টা চাপুন, একে একে পুরো শব্দ হয়ে যাবে। নিচের তালিকা থেকে শব্দ বাছুন, বা নিজের শব্দ দিন।</p></div>
+ <form id="find"><input type="text" id="any" aria-label="যেকোনো বাংলা শব্দ" placeholder="যেকোনো বাংলা শব্দ" autocomplete="off"><button class="go">কী দেখান</button></form></div>
+ <div class="stage"><div class="word" id="word" aria-live="polite"></div>
+  <div><div class="steps" id="steps"></div><p id="hint" hidden>রেফ (র্) দুইভাবে আসে: Shift+F, অথবা R তারপর H।</p>
+  <div class="ctl"><button id="prev">আগের কী</button><button id="next">পরের কী</button><button class="go" id="play">চালিয়ে দেখান</button><label><input type="checkbox" id="alt" checked>Alt শর্টকাট</label></div></div></div>
+ <div class="scroll" id="wrap"><div class="kb" id="kb"></div></div>
+ <p class="note">হলুদ কী-তে স্বরচিহ্ন। কী-র ওপরে ডান দিকের অক্ষরটা আসে Shift চেপে।</p>
+ <div class="try"><label for="mine">নিজে লিখে দেখুন</label><input type="text" id="mine" autocomplete="off" spellcheck="false" placeholder="Bornona চালু করে লিখুন"><output id="say"></output></div>
+</div></header><div class="edge"></div>
+<main>
+<div class="band"><div class="in"><h2>ছয়টা নিয়ম জানলেই সব শব্দ লেখা যায়</h2><div class="rules" id="rules"></div></div></div>
+<div class="band lv"><div class="in"><h2>সহজ থেকে কঠিন শব্দ</h2><p>কোনো শব্দে চাপ দিলে ওপরের কিবোর্ডে তার কী-গুলো দেখাবে।</p><br><div id="levels"></div></div></div>
+<div class="band"><div class="in"><h2>যে কী-গুলো মনে রাখা দরকার</h2><div class="ref" id="ref"></div></div></div>
+</main><footer></footer>
+<script>
+{
+const MAP=/*MAP*/null/*END*/;
+/*CORE*/
+const HAS='\u09cd',FULL={'া':'আ','ি':'ই','ী':'ঈ','ু':'উ','ূ':'ঊ','ৃ':'ঋ','ে':'এ','ৈ':'ঐ','ো':'ও','ৌ':'ঔ'};
+const nf=s=>s.normalize('NFC');
+const TOK={};
+for(const k in MAP){const [n,s,a]=MAP[k];if(a&&!/[0-9]/.test(a)&&!Object.values(FULL).includes(a))TOK[nf(a)]=[['a',k]];}
+for(const k in MAP)if(MAP[k][1])TOK[nf(MAP[k][1])]=[['s',k]];
+for(const k in MAP)if(MAP[k][0])TOK[nf(MAP[k][0])]=[['',k]];
+for(const k in MAP)for(const i of[0,1]){const f=FULL[MAP[k][i]];if(f)TOK[f]=[['','H'],[i?'s':'',k]];}
+TOK[' ']=[['','Space']];
+const NAMES=Object.keys(TOK).sort((a,b)=>b.length-a.length);
+function keysFor(w,alt){w=nf(w.trim());const out=[];let i=0;
+ while(i<w.length){const t=NAMES.find(t=>w.startsWith(t,i)&&(alt||TOK[t][0][0]!=='a'||t.includes('\u200d')));if(!t)return null;out.push(...TOK[t]);i+=t.length}return out}
+function typed(keys){let o='',h=false;return keys.map(([m,k])=>{const c=k==='Space'?' ':MAP[k][m==='s'?1:m==='a'?2:0];
+ if(h){h=false;if(m!=='a'&&FULL[c]){o=o.slice(0,-1)+FULL[c];return o}if(c===HAS){o+='\u200c';return o}if(c==='্র'||c==='্য'){o=o.slice(0,-1)+c;return o}}
+ o+=c;h=c===HAS&&m==='';return o})}
+const LEVELS=[
+['শুধু অক্ষর','অক্ষরের কী পরপর চাপুন।','কলম ঘর বন সময় নরম গরম শহর'],
+['স্বরচিহ্ন','আগে অক্ষর, পরে চিহ্ন।','মা বাবা কি নদী ফুল দেশ ভালো তুমি কেমন পানি দূর বাড়ি মেয়ে দৌড় কৃষক'],
+['পূর্ণ স্বরবর্ণ','H চেপে স্বরচিহ্নের কী। শুধু অ আসে Shift+A-তে।','আমি আমার এক বই ভাই আছে ওরা ইলিশ ঈদ উপর অনেক ঋণ ঐক্য ঔষধ'],
+['ং ঃ ঁ ৎ ঙ','চন্দ্রবিন্দু বসে স্বরচিহ্নের পরে।','বাংলা রং চাঁদ হাঁস হঠাৎ দুঃখ ভাঙা'],
+['যুক্তবর্ণ','দুই অক্ষরের মাঝখানে H।','কিন্তু সুন্দর রাস্তা কষ্ট বন্ধু গল্প আনন্দ ইচ্ছা উত্তর শক্তি বাচ্চা'],
+['রেফ আর ফলা','রেফ অক্ষরের আগে, ফলা অক্ষরের পরে।','বর্ণনা কর্ম ধর্ম অর্থ সূর্য গ্রাম প্রথম ধন্যবাদ বিদ্যালয় বিশ্ব পৃথিবী'],
+['কঠিন শব্দ','একই নিয়মগুলো একসঙ্গে।','ক্ষমা শিক্ষা জ্ঞান বিজ্ঞান পঞ্চাশ মঙ্গল র‍্যাব চট্টগ্রাম স্বাধীনতা মুক্তিযুদ্ধ রাষ্ট্রপতি সংস্কৃতি প্রতিষ্ঠান লক্ষ্মী উজ্জ্বল কর্তৃপক্ষ ঘূর্ণিঝড় দ্বন্দ্ব আকাঙ্ক্ষা বিশ্ববিদ্যালয় ব্রাহ্মণবাড়িয়া']
+].map(([t,d,w])=>[t,d,w.split(' ')]);
+/*ENDCORE*/
+const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const nm=([m,k])=>(m==='s'?'Shift+':m==='a'?'Alt+':'')+k;
+const show=c=>!c||c==='\u200c'?'':esc(/^[\u0981-\u0983\u09bc-\u09cd\u09d7\u200d]/.test(c)?'◌'+c:c);
+const seq=w=>(keysFor(w,$('alt').checked)||[]).map(k=>`<kbd class="${k[0]}">${esc(nm(k))}</kbd>`).join('');
+const ROWS=['` 1 2 3 4 5 6 7 8 9 0 - =','Q W E R T Y U I O P [ ] \\',"A S D F G H J K L ; '",'Z X C V B N M , . /'].map(r=>r.split(' '));
+const mod=(id,t)=>`<span class="k m" data-m="${id}">${t}</span>`;
+$('kb').innerHTML=ROWS.map((r,i)=>`<div>${i===1?mod('','Tab'):i===2?mod('','Caps'):i===3?mod('s','Shift'):''}${r.map(k=>`<span class="k${FULL[MAP[k][0]]?' v':''}" data-k="${esc(k)}"><s>${esc(k)}</s><u>${show(MAP[k][1])}</u><em>${show(MAP[k][0])}</em></span>`).join('')}${i===0?mod('','⌫'):i===2?mod('','Enter'):i===3?mod('s','Shift'):''}</div>`).join('')+`<div>${mod('','Ctrl')}${mod('','Win')}${mod('a','Alt')}<span class="k m sp" data-k="Space">Space</span>${mod('a','Alt')}${mod('','Ctrl')}</div>`;
+const ring=(n,r,w,h,f,o=0)=>Array.from({length:n},(_,i)=>`<ellipse cx="0" cy="${-r}" rx="${w}" ry="${h}" fill="${f}" transform="rotate(${i*360/n+o})"/>`).join('');
+for(const e of document.querySelectorAll('.fl'))e.innerHTML=ring(12,68,15,28,'#00858f')+ring(12,58,13,26,'#e0216b',15)+ring(12,56,6,18,'#ff7fab',15)+ring(10,36,11,20,'#fff')+ring(10,35,5,13,'#ffd9e6')+ring(8,18,8,13,'#ffcf33',10)+'<circle r="12" fill="#c4145a"/>'+ring(8,7,1.6,1.6,'#ffcf33');
+let word='বর্ণনা',at=1,timer=0,keys=[],outs=[];
+function draw(){
+ const k=keys[at],done=at>=keys.length;
+ $('word').classList.toggle('long',word.length>9);
+ $('word').innerHTML=done?esc(word):`${esc(at?outs[at-1]:'')}<i>${at?'':esc(word)}</i>`;
+ $('hint').hidden=!keys.some(q=>nm(q)==='Shift+F');
+ $('steps').innerHTML=keys.map((q,i)=>`<button data-i="${i}" class="${i===at?'on':i<at?'was':''}"><b>${esc(nm(q))}</b><span>${esc(outs[i])}</span></button>`).join('');
+ for(const e of $('kb').querySelectorAll('.k')){const hit=!done&&(e.dataset.k===k[1]||(k[0]&&e.dataset.m===k[0]));e.classList.toggle('on',hit);e.classList.toggle('sh',hit&&k[0]==='s');e.classList.toggle('no',hit&&!k[0]);
+  if(hit&&e.dataset.k){const w=$('wrap');w.scrollLeft=e.offsetLeft-w.offsetLeft-w.clientWidth/2}}
+}
+function pick(w,i=0){const q=keysFor(w,$('alt').checked);if(!q||!q.length){$('say').textContent='';$('word').textContent='এই লেখায় এমন অক্ষর আছে, যা Bornona-তে নেই';return false}
+ stop();word=w.trim();keys=q;outs=typed(q);at=Math.min(i,q.length);$('mine').value='';$('say').textContent='';draw();return true}
+function stop(){clearInterval(timer);timer=0;$('play').textContent='চালিয়ে দেখান'}
+$('play').onclick=()=>{if(timer)return stop();at=0;draw();$('play').textContent='থামান';timer=setInterval(()=>{at++;draw();if(at>=keys.length)stop()},1100)};
+$('prev').onclick=()=>{stop();at=Math.max(0,at-1);draw()};$('next').onclick=()=>{stop();at=Math.min(keys.length,at+1);draw()};
+$('steps').onclick=e=>{const b=e.target.closest('button');if(b){stop();at=+b.dataset.i;draw()}};
+$('find').onsubmit=e=>{e.preventDefault();if($('any').value.trim())pick($('any').value)};
+$('mine').oninput=()=>{stop();const v=nf($('mine').value),i=v?outs.findLastIndex(o=>nf(o)===v):-1;
+ if(!v){at=0;$('say').textContent=''}else if(v===nf(word)){at=keys.length;$('say').textContent='ঠিক হয়েছে!'}
+ else if(i>=0){at=i+1;$('say').textContent='ঠিক আছে, পরের কী: '+nm(keys[at])}
+ else if(outs.some(o=>nf(o).startsWith(v))){at=outs.findIndex(o=>nf(o).startsWith(v));$('say').textContent=nm(keys[at])==='Shift+F'?'ঠিক আছে, রেফের জন্য এবার H':'ঠিক আছে, লিখে যান'}
+ else{$('say').textContent='মিলছে না, শেষ অক্ষরটা মুছে আবার দিন'}draw()};
+const LOOK=[['ক','#d01a60'],['কি','#00707c'],['আ','#6b3fb0'],['চাঁ','#bd450b'],['ন্ত','#1d5cb8'],['র্ক','#a8123c'],['ক্ষ','#00555e']];
+function lists(){
+ $('levels').innerHTML=LEVELS.map(([t,d,w],i)=>`<section style="--c:${LOOK[i][1]}"><header><div class="word">${LOOK[i][0]}</div><h3>${t}</h3><p>${d}</p></header><div class="ws">${w.map(x=>`<button data-w="${x}"><span class="word">${x}</span><span class="seq">${seq(x)}</span></button>`).join('')}</div></section>`).join('');
+ $('rules').innerHTML=[['স্বরচিহ্ন অক্ষরের পরে','কি লিখতে আগে ক, তারপর ি।','কি'],['পূর্ণ স্বরবর্ণে আগে H','H-এর পরে স্বরচিহ্নের কী চাপলে আ, ই, এ হয়ে যায়।','আমি'],['যুক্তবর্ণে মাঝখানে H','প্রথম অক্ষর, H, দ্বিতীয় অক্ষর।','কিন্তু'],['রেফ অক্ষরের আগে','রেফ দেখা যায় পরের অক্ষরের মাথায়, কিন্তু চাপতে হয় তার আগে। Shift+F, অথবা R তারপর H: দুটোতেই একই রেফ (র্) আসে।','বর্ণনা'],['র-ফলা আর য-ফলা অক্ষরের পরে','র-ফলা Shift+P, য-ফলা Shift+V।','গ্রাম'],['চন্দ্রবিন্দু স্বরচিহ্নের পরে','অক্ষর, স্বরচিহ্ন, তারপর Shift+2।','চাঁদ']].map(([t,d,w])=>`<div><div class="word">${w}</div><h3>${t}</h3><p>${d}</p><div class="seq">${seq(w)}</div>${w==='বর্ণনা'?`<div class="seq"><span>বা</span>${['B','R','H','Shift+N','N','A'].map(x=>`<kbd${x.startsWith('Shift')?' class="s"':''}>${x}</kbd>`).join('')}</div>`:''}</div>`).join('')}
+const li=(a,b)=>`<li><b>${show(a)}</b><span class="seq">${b.map(x=>`<kbd class="${x.startsWith('Shift')?'s':x.startsWith('Alt')?'a':''}">${esc(x)}</kbd>`).join('')}</span></li>`;
+$('ref').innerHTML=[['পূর্ণ স্বরবর্ণ',['অ',...Object.values(FULL)].map(v=>li(v,TOK[v].map(nm)))],
+ ['চিহ্ন আর ফলা',['র্','্র','্য','ং','ঃ','ঁ','ৎ','।','৳','ঙ','ঞ'].map(v=>li(v,v==='র্'?['Shift+F','বা R, H']:TOK[v].map(nm)))],
+ ['Alt শর্টকাট',['K','J','C','G','V','L'].map(k=>li(MAP[k][2],['Alt+'+k])).concat(li('0–9',['Alt+0 – 9']))]].map(([t,l])=>`<div><h3>${t}</h3><ul>${l.join('')}</ul></div>`).join('');
+$('levels').onclick=e=>{const b=e.target.closest('button');if(b&&pick(b.dataset.w))scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('alt').onchange=()=>{lists();pick(word)};
+const start=d=>{if(d&&typeof d.alt==='boolean')$('alt').checked=d.alt;lists();pick(d?.word||word,d?.at??1);if(d?.any)$('any').value=d.any;if(d?.mine){$('mine').value=d.mine;$('mine').oninput()}};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({word,at,alt:$('alt').checked,any:$('any').value,mine:$('mine').value}));
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script></body></html>
