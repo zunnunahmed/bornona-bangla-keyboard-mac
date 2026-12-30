@@ -4,17 +4,19 @@
 
 The **Bornona** fixed Bangla keyboard layout for macOS. It is a native keyboard layout, so no extra app runs in the background.
 
-![Bornona typing guide: the keyboard shows which key to press next](docs/guide.png)
+**[Bornona ডাউনলোড / Download](https://github.com/zunnunahmed/bornona-bangla-keyboard-mac/releases/latest/download/Bornona.bundle.zip)** · **[অনলাইন টাইপিং গাইড / Online typing guide](https://zunnunahmed.github.io/bornona-bangla-keyboard-mac/guide/)**
+
+[![Bornona typing guide: the keyboard shows which key to press next](docs/guide.png)](https://zunnunahmed.github.io/bornona-bangla-keyboard-mac/guide/)
 
 ## ম্যাকে ইনস্টল
 
 ### ধাপ ১: ডাউনলোড
 
-এই পেজের ওপরে সবুজ **Code** বাটন → **Download ZIP**। **Downloads** ফোল্ডারে ZIP-টা পাবেন। ডাবল ক্লিক করে খুলুন (Safari নিজেই খুলে দিতে পারে)।
+**[Bornona.bundle.zip](https://github.com/zunnunahmed/bornona-bangla-keyboard-mac/releases/latest/download/Bornona.bundle.zip)** ডাউনলোড করুন। **Downloads** ফোল্ডারে ZIP-টা পাবেন। ডাবল ক্লিক করে খুলুন (Safari নিজেই খুলে দিতে পারে)।
 
 ### ধাপ ২: ফাইলটা ঠিক জায়গায় রাখুন
 
-1. খোলা ফোল্ডার থেকে **Bornona.bundle** সিলেক্ট করে `Cmd+C` চাপুন।
+1. **Bornona.bundle** সিলেক্ট করে `Cmd+C` চাপুন।
 2. Finder-এ `Cmd+Shift+G` চাপুন।
 3. `~/Library/Keyboard Layouts` লিখে **Enter** চাপুন।
 4. সেখানে `Cmd+V` চেপে পেস্ট করুন।
@@ -50,7 +52,7 @@ mkdir -p ~/Library/"Keyboard Layouts" && curl -fsSL https://github.com/zunnunahm
 
 ## Install on a Mac
 
-1. **Download:** click the green **Code** button, choose **Download ZIP**, and open the ZIP in Downloads.
+1. **Download:** get **[Bornona.bundle.zip](https://github.com/zunnunahmed/bornona-bangla-keyboard-mac/releases/latest/download/Bornona.bundle.zip)** and open it in Downloads.
 2. **Copy the file:** select **Bornona.bundle** and press `Cmd+C`. In Finder press `Cmd+Shift+G`, enter `~/Library/Keyboard Layouts`, press Return, then press `Cmd+V`.
 3. **Log out and log in again** from the Apple menu.
 4. **Add it:** open **System Settings → Keyboard**, click **Edit** next to **Input Sources**, click **+**, choose **Bangla**, then **Bornona**, and click **Add**.
@@ -116,9 +118,9 @@ Built and tested on macOS 27. Other versions have not been tested.
 
 ## টাইপিং গাইড / Typing guide
 
-ZIP-এর ভেতরের `guide/index.html` ব্রাউজারে খুলুন। সহজ থেকে কঠিন ৮৬টা শব্দ কোন কী দিয়ে লিখতে হয়, কিবোর্ডের ছবিতে ধাপে ধাপে দেখায়।
+**[অনলাইনে খুলুন](https://zunnunahmed.github.io/bornona-bangla-keyboard-mac/guide/)**, ফোনেও চলে। সহজ থেকে কঠিন ৮৬টা শব্দ কোন কী দিয়ে লিখতে হয়, কিবোর্ডের ছবিতে ধাপে ধাপে দেখায়।
 
-Open `guide/index.html` from the ZIP in a browser. It shows, key by key, how to type 86 words from easy to hard, or any word you enter.
+**[Open it online](https://zunnunahmed.github.io/bornona-bangla-keyboard-mac/guide/)**. It shows, key by key, how to type 86 words from easy to hard, or any word you enter.
 
 ## নিয়ম / Rules
 
